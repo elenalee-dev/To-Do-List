@@ -1,0 +1,65 @@
+body {
+  background-color: #8CC0EB;
+}
+
+.app {
+  background-color: #BFDDF0;
+  min-height: 80vh;
+  width: 400px;
+  margin: 20px auto;
+}
+
+.crossed {
+  text-decoration-line: line-through;
+  text-decoration-color: red;
+  text-decoration-thickness: 2px;
+  background-color: #eed8d8;
+}
+
+ul, li {
+  list-style-type: none;
+  padding: 10px;
+  margin: 0;
+  font-family: "Lora", serif;
+}
+
+h1 {
+  font-family: "Lora", serif;
+  color: #6d6666;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px;
+  border: none;
+  width: 70%;
+  color: #242121;
+  font-size: 16px;
+  font-family: "Lora", serif;
+}
+
+.btn-add {
+  background-color: #b1dac7;
+  margin-top: 5px;
+}
+
+.btn-delete {
+  background-color: #d98686;
+  margin-bottom: 5px;
+}
+
+input {
+  flex: 1;
+  padding: 8px;
+  margin: 10px;
+  font-family: "Lora", serif;
+}
+
+.img {
+  border-radius: 50%;
+  margin: 15px;
+}
